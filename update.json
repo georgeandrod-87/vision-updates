@@ -2,6 +2,6 @@
   "versionCode": 13,
   "versionName": "0.6.2-prototype",
   "apkUrl": "https://raw.githubusercontent.com/georgeandrod-87/vision-updates/main/vision.apk.b64",
-  "sha256": "90a79feb26eda77e7fab68f370009fef6a58b8f4e5e8ca102d3ba672027f623a",
+  "sha256": "21c422e38b8509477f875c533c492857ab07172deb5d38541dc0902358ae0593",
   "notes": "Botão flutuante agora usa o ícone do Visão Branco, sem a letra V. Inclui executor automático de legendas mais robusto e correção do falso erro."
 }
