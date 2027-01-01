@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.5.3-prototype",
+  "versionCode": 11,
+  "versionName": "0.6.0-prototype",
   "apkUrl": "https://raw.githubusercontent.com/georgeandrod-87/vision-updates/main/vision.apk.b64",
-  "sha256": "9099422478be03ac9f9a1de389e4ac84832956ab8684da9c6f2baefec5a60361",
-  "notes": "Logs do Vision e do app testado para copiar/exportar, depuração Wi-Fi somente leitura com token, rótulos nos campos e estado checked na árvore."
+  "sha256": "4a2e71d1332ef5f178f84ee630019fd3f927710c0ec9f64d9e699bffd4b83893",
+  "notes": "Primeiro executor automático de roteiro: item 4 do ClipGo com legendas PT/EN, espera da fila, evidências, logs e relatório copiável."
 }
