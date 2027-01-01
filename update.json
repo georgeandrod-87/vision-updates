@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.6.0-prototype",
+  "versionCode": 13,
+  "versionName": "0.6.2-prototype",
   "apkUrl": "https://raw.githubusercontent.com/georgeandrod-87/vision-updates/main/vision.apk.b64",
-  "sha256": "4a2e71d1332ef5f178f84ee630019fd3f927710c0ec9f64d9e699bffd4b83893",
-  "notes": "Primeiro executor automático de roteiro: item 4 do ClipGo com legendas PT/EN, espera da fila, evidências, logs e relatório copiável."
+  "sha256": "90a79feb26eda77e7fab68f370009fef6a58b8f4e5e8ca102d3ba672027f623a",
+  "notes": "Botão flutuante agora usa o ícone do Visão Branco, sem a letra V. Inclui executor automático de legendas mais robusto e correção do falso erro."
 }
