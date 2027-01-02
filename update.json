@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.8.7-prototype",
+  "versionCode": 30,
+  "versionName": "0.8.8-prototype",
   "apkUrl": "https://raw.githubusercontent.com/georgeandrod-87/vision-updates/main/vision.apk.b64",
-  "sha256": "59aeffb883ac08bcb10139982cc75ede388b0917261a7559c7b4af2aefb4e08a",
-  "notes": "Corrige saída do ClipGo ao fechar teclado/rolar na suíte: sinal fraco de URL não confirma, Back só com teclado visível e recuperação do primeiro plano; mantém sinal de término."
+  "sha256": "db2f8cb907156391bd3cdc409e3dcb07e1ee17e5e06bf52bb196c938725b6d60",
+  "notes": "Diagnostica fila/recentes/toast do ClipGo na suíte, evita rolagem cega após Baixar, reconhece duplicado/concluído e tenta Baixar uma vez se nenhum sinal aparecer; mantém sinal de término."
 }
