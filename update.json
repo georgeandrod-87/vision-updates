@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.7.0-prototype",
+  "versionCode": 22,
+  "versionName": "0.8.0-prototype",
   "apkUrl": "https://raw.githubusercontent.com/georgeandrod-87/vision-updates/main/vision.apk.b64",
-  "sha256": "f51cdfb4cee71562d2ede2e1a89f082218d27bb62711609cd51ae1942017beb8",
-  "notes": "Novo executor automático do item 5 do ClipGo: MP3 com capa/tags; mantém cancelamento ao parar a sessão."
+  "sha256": "a594e68e01c9da5d662662cc168662a53ffa74d98d5671592bff31c04bac254c",
+  "notes": "Suíte completa do ClipGo itens 1 a 11: erro registra evidência, pula para o próximo e continua; relatório único."
 }
