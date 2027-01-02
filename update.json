@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.8.2-prototype",
+  "versionCode": 25,
+  "versionName": "0.8.3-prototype",
   "apkUrl": "https://raw.githubusercontent.com/georgeandrod-87/vision-updates/main/vision.apk.b64",
-  "sha256": "124d8581a3d32ad4c3afcc9cc34b94aad02f3cc49d1a9347138d30986a7e8d66",
-  "notes": "Corrige suíte: fecha teclado após URL, prioriza id exato, abre Configurações e aguarda Histórico."
+  "sha256": "0799d3486d242ddaee4e4d6e1f493006c07bb83a7bd494e7dd549ecc467b9ecf",
+  "notes": "Corrige suíte: URL normalizada/refoco, confirmação no Histórico e retorno da sugestão externa."
 }
