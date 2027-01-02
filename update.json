@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.6.6-prototype",
+  "versionCode": 18,
+  "versionName": "0.6.7-prototype",
   "apkUrl": "https://raw.githubusercontent.com/georgeandrod-87/vision-updates/main/vision.apk.b64",
-  "sha256": "0df7f1a1d1750157b8210f7e44349085e17c873ff12f5c2c5f142049c8ec7484",
-  "notes": "Executor falha rápido se o download não entrar na fila em 30s e não encerra só porque o ClipGo saiu do primeiro plano."
+  "sha256": "607b0c2f6fef50759ffd51343ff92eea4227cf830ca9de207e5d10d5418b026a",
+  "notes": "Executor rola a tela para Legendas, Baixar e fila; falha rápido se não entrar na fila e não encerra por sair do primeiro plano."
 }
