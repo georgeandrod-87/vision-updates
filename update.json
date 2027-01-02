@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.6.7-prototype",
+  "versionCode": 19,
+  "versionName": "0.6.8-prototype",
   "apkUrl": "https://raw.githubusercontent.com/georgeandrod-87/vision-updates/main/vision.apk.b64",
-  "sha256": "607b0c2f6fef50759ffd51343ff92eea4227cf830ca9de207e5d10d5418b026a",
-  "notes": "Executor rola a tela para Legendas, Baixar e fila; falha rápido se não entrar na fila e não encerra por sair do primeiro plano."
+  "sha256": "d5936fe8730714237eb35a210ce98f4e469fc3b21c4b3cc2bb9ab7c9573014a7",
+  "notes": "Vision reconhece a janela do ClipGo mesmo quando o overlay ou outra janela está ativa."
 }
