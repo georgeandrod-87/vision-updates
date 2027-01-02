@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.8.1-prototype",
+  "versionCode": 24,
+  "versionName": "0.8.2-prototype",
   "apkUrl": "https://raw.githubusercontent.com/georgeandrod-87/vision-updates/main/vision.apk.b64",
-  "sha256": "4429761bec59f048d75c1da350a6ba44c2d3a8e475ddd2960608a8ba91f9ac33",
-  "notes": "Suíte completa do ClipGo; item 1 playlist/canal marcado como obsoleto para remoção na próxima versão."
+  "sha256": "124d8581a3d32ad4c3afcc9cc34b94aad02f3cc49d1a9347138d30986a7e8d66",
+  "notes": "Corrige suíte: fecha teclado após URL, prioriza id exato, abre Configurações e aguarda Histórico."
 }
