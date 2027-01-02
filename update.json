@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.6.3-prototype",
+  "versionCode": 15,
+  "versionName": "0.6.4-prototype",
   "apkUrl": "https://raw.githubusercontent.com/georgeandrod-87/vision-updates/main/vision.apk.b64",
-  "sha256": "d9856270767d3cf0e5b664ca3f3392d60ba23ae66e822c821bb8c2e1f145ab78",
-  "notes": "Ícone flutuante do Visão Branco agora é circular, sem fundo quadrado."
+  "sha256": "f0d41071129d6d7cab549a554d48df21281601e05e5095118261c6c7f7b46c75",
+  "notes": "Executor reconhece erro 429/limite do YouTube, para de alternar Histórico/Início e não reabre o ClipGo repetidamente."
 }
