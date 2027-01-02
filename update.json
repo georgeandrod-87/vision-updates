@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.6.5-prototype",
+  "versionCode": 17,
+  "versionName": "0.6.6-prototype",
   "apkUrl": "https://raw.githubusercontent.com/georgeandrod-87/vision-updates/main/vision.apk.b64",
-  "sha256": "0941cafec5f76817c653d7bfa406b6a669ffefd601152e8516e3980cc7a04b3c",
-  "notes": "Executor expande Opções avançadas quando Legendas PT/EN está minimizada, sem depender de clique manual."
+  "sha256": "0df7f1a1d1750157b8210f7e44349085e17c873ff12f5c2c5f142049c8ec7484",
+  "notes": "Executor falha rápido se o download não entrar na fila em 30s e não encerra só porque o ClipGo saiu do primeiro plano."
 }
