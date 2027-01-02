@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.6.8-prototype",
+  "versionCode": 20,
+  "versionName": "0.6.9-prototype",
   "apkUrl": "https://raw.githubusercontent.com/georgeandrod-87/vision-updates/main/vision.apk.b64",
-  "sha256": "d5936fe8730714237eb35a210ce98f4e469fc3b21c4b3cc2bb9ab7c9573014a7",
-  "notes": "Vision reconhece a janela do ClipGo mesmo quando o overlay ou outra janela está ativa."
+  "sha256": "87ecacdf51eeb4f4cc4fd07a88fdbbbf33c6eab85ee1aefd9479215351ee743e",
+  "notes": "Parar sessão também cancela a automação em execução; inclui detecção da janela do ClipGo atrás do overlay."
 }
